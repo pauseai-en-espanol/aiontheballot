@@ -239,7 +239,7 @@ importers:
         version: link:../../packages/observability
       '@aiontheballot/og':
         specifier: workspace:*
-        version: file:packages/og(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+        version: file:packages/og(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
       '@ark-ui/react':
         specifier: 5.40.0
         version: 5.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -264,10 +264,10 @@ importers:
     devDependencies:
       '@aiontheballot/ui':
         specifier: workspace:*
-        version: file:packages/ui(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+        version: file:packages/ui(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
       '@pandacss/dev':
         specifier: 2.5.0
-        version: 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+        version: 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
       '@pandacss/preset-base':
         specifier: 2.5.0
         version: 2.5.0
@@ -779,8 +779,8 @@ importers:
         specifier: 2.6.2
         version: 2.6.2
       satori:
-        specifier: 0.63.2
-        version: 0.63.2
+        specifier: 0.64.3
+        version: 0.64.3
     devDependencies:
       '@slango.configs/lint-staged':
         specifier: 2.0.11
@@ -1124,9 +1124,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@emnapi/core@1.11.3':
-    resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
-
   '@emnapi/core@2.0.0-beta.2':
     resolution: {integrity: sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==}
 
@@ -1135,9 +1132,6 @@ packages:
 
   '@emnapi/runtime@2.0.0-beta.2':
     resolution: {integrity: sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==}
-
-  '@emnapi/wasi-threads@1.2.3':
-    resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
 
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
@@ -3768,9 +3762,6 @@ packages:
   css-background-parser@0.1.0:
     resolution: {integrity: sha512-2EZLisiZQ+7m4wwur/qiYJRniHX4K5Tc9w93MT3AS0WS1u5kaZ4FKXlOTBhOjc+CgEgPiGY+fX1yWD8UwpEqUA==}
 
-  css-box-shadow@1.0.0-3:
-    resolution: {integrity: sha512-9jaqR6e7Ohds+aWwmhe6wILJ99xYQbfmK9QQB9CcMjDbTxPZjwEmUQpU91OG05Xgm8BahT5fW+svbsQGjS/zPg==}
-
   css-color-keywords@1.0.0:
     resolution: {integrity: sha512-FyyrDHZKEjXDpNJYvVsV960FiqQyXc/LlYmsxl2BcdMb2WPx0OGRVgTg55rPSyLSNMqP52R9r8geSp7apN3Ofg==}
     engines: {node: '>=4'}
@@ -5093,8 +5084,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  satori@0.63.2:
-    resolution: {integrity: sha512-h7dm4BRMo8F53l9vOXOIfJoqeVXuZvyz13VsvVuwJb72sLfq+8uddJIJcjLKLv2BqWzDvYIpzi3rvBBS+ETuvw==}
+  satori@0.64.3:
+    resolution: {integrity: sha512-OLllvoVcDUU2YGZHS9aiwxaj2o6Ebu/ndDNeZ7JenjtybGfqx/WdpyA87YteID7Jh23DIosdvwwCdRq7PDGjww==}
     engines: {node: '>=16'}
 
   saxes@6.0.0:
@@ -5617,21 +5608,21 @@ snapshots:
     dependencies:
       markdown-it: 15.0.3
 
-  '@aiontheballot/og@file:packages/og(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
+  '@aiontheballot/og@file:packages/og(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
     dependencies:
       '@aiontheballot/domain': file:packages/domain
-      '@aiontheballot/ui': file:packages/ui(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+      '@aiontheballot/ui': file:packages/ui(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
       '@resvg/resvg-js': 2.6.2
-      satori: 0.63.2
+      satori: 0.64.3
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
       - postcss
 
-  '@aiontheballot/ui@file:packages/ui(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
+  '@aiontheballot/ui@file:packages/ui(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
     dependencies:
       '@aiontheballot/domain': file:packages/domain
-      '@pandacss/dev': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+      '@pandacss/dev': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -5965,11 +5956,6 @@ snapshots:
   '@dbmate/win32-x64@2.38.1':
     optional: true
 
-  '@emnapi/core@1.11.3':
-    dependencies:
-      '@emnapi/wasi-threads': 1.2.3
-      tslib: 2.9.1
-
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
       '@emnapi/wasi-threads': 2.2.0
@@ -5980,10 +5966,6 @@ snapshots:
       tslib: 2.9.1
 
   '@emnapi/runtime@2.0.0-beta.2':
-    dependencies:
-      tslib: 2.9.1
-
-  '@emnapi/wasi-threads@1.2.3':
     dependencies:
       tslib: 2.9.1
 
@@ -6337,9 +6319,9 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)':
     dependencies:
-      '@emnapi/core': 1.11.3
+      '@emnapi/core': 2.0.0-beta.2
       '@emnapi/runtime': 1.11.3
       '@tybys/wasm-util': 0.10.4
 
@@ -6531,10 +6513,10 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.93.0':
     optional: true
 
-  '@pandacss/cli@2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@pandacss/cli@2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)':
     dependencies:
       '@clack/prompts': 1.7.0
-      '@pandacss/compiler': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)
       '@pandacss/compiler-shared': 2.5.0
       '@pandacss/config': 2.5.0
       '@pandacss/types': 2.5.0
@@ -6591,9 +6573,9 @@ snapshots:
   '@pandacss/compiler-win32-x64-msvc@2.5.0':
     optional: true
 
-  '@pandacss/compiler@2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@pandacss/compiler@2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)':
     dependencies:
-      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)
       '@pandacss/compiler-shared': 2.5.0
       '@pandacss/config': 2.5.0
       '@pandacss/types': 2.5.0
@@ -6640,12 +6622,12 @@ snapshots:
       microdiff: 1.5.0
       rolldown: 1.2.7
 
-  '@pandacss/dev@2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
+  '@pandacss/dev@2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
     dependencies:
-      '@pandacss/cli': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@pandacss/compiler': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/cli': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)
       '@pandacss/config': 2.5.0
-      '@pandacss/postcss': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
+      '@pandacss/postcss': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)
       '@pandacss/types': 2.5.0
     optionalDependencies:
       postcss: 8.5.32
@@ -6666,9 +6648,9 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@pandacss/postcss@2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
+  '@pandacss/postcss@2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)(postcss@8.5.32)':
     dependencies:
-      '@pandacss/compiler': 2.5.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler': 2.5.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@1.11.3)
       '@pandacss/compiler-shared': 2.5.0
       postcss: 8.5.32
     transitivePeerDependencies:
@@ -8605,8 +8587,6 @@ snapshots:
 
   css-background-parser@0.1.0: {}
 
-  css-box-shadow@1.0.0-3: {}
-
   css-color-keywords@1.0.0: {}
 
   css-gradient-parser@0.0.17: {}
@@ -10122,11 +10102,10 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  satori@0.63.2:
+  satori@0.64.3:
     dependencies:
       '@shuding/opentype.js': 1.4.0-beta.0
       css-background-parser: 0.1.0
-      css-box-shadow: 1.0.0-3
       css-gradient-parser: 0.0.17
       css-to-react-native: 3.2.0
       emoji-regex-xs: 2.0.1
