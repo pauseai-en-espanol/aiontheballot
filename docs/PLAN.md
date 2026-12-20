@@ -3608,6 +3608,11 @@ packages/db/demo/print.ts fill <site> <election>` prints one `DO` block that fil
   log-removals. Spec: data model §3.7; editorial workflow CR1.9, H1.4; public site §5.6; runbook corrections §8;
   ADR-0002 §6, §12, §14.
 
+- **R249. The audit log sorts its entries by number.** Found while testing R248: the query selects each entry's id as
+  text under the name `id` and ordered by `id`, which Postgres reads as the text, so 999 came before 1000. Where ids
+  gained a digit, the newest entries left the first page and the next pages didn't follow on. It orders by the column
+  now. Test first: the API's, two pages of entries on both sides of a new digit.
+
 ## Queued work
 
 Approved by Dani and not built yet, in this order. A new session starts here. The drawings are on a private canvas,

@@ -72,8 +72,9 @@ export const listAudit = async (
   if (filter.before) {
     query = query.where(sql<boolean>`id < ${filter.before}::bigint`);
   }
+  // By the column, not its alias: `id` alone would be the text selected above, and '999' sorts after '1000'.
   const rows = await query
-    .orderBy('id', 'desc')
+    .orderBy('app.audit_log.id', 'desc')
     .limit(AUDIT_PAGE + 1)
     .execute();
   const page = rows.slice(0, AUDIT_PAGE);

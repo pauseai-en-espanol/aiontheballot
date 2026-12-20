@@ -131,6 +131,28 @@ describe('the records (editorial workflow H1, H3; PLAN R150)', () => {
     });
   });
 
+  it('are listed in the order they were written, also where their ids gain a digit', async () => {
+    await inRolledBackTransaction(async (trx) => {
+      await sql`RESET ROLE`.execute(trx);
+      // Ids of nine digits and of ten: as text, the first would come after the second.
+      const last = 999_999_999;
+      await sql`
+        INSERT INTO app.audit_log (id, tenant_id, actor_id, action, table_name, row_id, diff)
+        OVERRIDING SYSTEM VALUE
+        SELECT n, ${TENANT_A}, NULL, 'update', 'cifras_de_prueba', n::text, '{}'::jsonb
+          FROM generate_series(${last - AUDIT_PAGE}::bigint, ${last + 5}::bigint) AS n`.execute(
+        trx,
+      );
+      await as(trx, USERS.countryAdminA);
+      const filter = { tenantId: TENANT_A, table: 'cifras_de_prueba' };
+      const first = await listAudit(trx, filter);
+      const second = await listAudit(trx, { ...filter, before: first.next ?? '' });
+      const ids = [...first.entries, ...second.entries].map((entry) => Number(entry.id));
+      expect(ids).toEqual(Array.from({ length: AUDIT_PAGE + 6 }, (_, index) => last + 5 - index));
+      expect(second.next).toBeNull();
+    });
+  });
+
   it("show a site's audit log to its country admins and platform admins only, filtered and a page at a time", async () => {
     await inRolledBackTransaction(async (trx) => {
       await as(trx, USERS.countryAdminA);
