@@ -1,5 +1,11 @@
 # @aiontheballot/web
 
+## 0.24.6
+
+### Patch Changes
+
+- e49f03f: Dependencies bump
+
 ## 0.24.5
 
 ### Patch Changes

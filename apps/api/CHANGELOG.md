@@ -1,5 +1,13 @@
 # @aiontheballot/api
 
+## 0.41.1
+
+### Patch Changes
+
+- 615310d: The audit log lists its entries newest first also where their ids gain a digit: they were sorted as text, which hid the
+  newest ones past the first page and broke going to the next.
+- e49f03f: Dependencies bump
+
 ## 0.41.0
 
 ### Minor Changes
