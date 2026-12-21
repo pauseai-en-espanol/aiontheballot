@@ -7,12 +7,12 @@ aiontheballot-migrations:
 aiontheballot-api:
   nameOverride: api
   image:
-    tag: '0.41.0.3cbbc35'
+    tag: '0.41.1.a940c79'
 aiontheballot-web:
   nameOverride: web
   image:
-    tag: '0.24.5.3cbbc35'
+    tag: '0.24.6.a940c79'
 aiontheballot-admin:
   nameOverride: admin
   image:
-    tag: '0.44.0.3cbbc35'
+    tag: '0.44.1.a940c79'
