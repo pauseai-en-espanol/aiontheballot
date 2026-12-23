@@ -213,17 +213,19 @@ export const buildWorkerApp = ({
         }
       });
       try {
-        return await queue.run(async () => {
+        // The queue is never handed the reply: awaited, one whose connection went away doesn't settle (fastify 5.12.9),
+        // and no job after it would get its turn.
+        const finished = await queue.run(async () => {
           if (gone || request.raw.destroyed) {
-            return reply;
+            return false;
           }
           const source = await jobSource(db, id);
           if (!source) {
-            return reply.code(404).send({ error: 'notFound' });
+            throw new Refused(404, 'notFound');
           }
           const bytes = await readCapped(request.body, MAX_COPY_BYTES);
           if (!isCopy(bytes, source.sha256)) {
-            return reply.code(422).send({ error: 'mismatch' });
+            throw new Refused(422, 'mismatch');
           }
           let result: Extraction | Failed;
           try {
@@ -233,16 +235,18 @@ export const buildWorkerApp = ({
             const reason = error instanceof Error ? error.name : 'unknown';
             request.log.error({ job: id, reason }, 'Extraction could not run');
             onFault(new Error(`Extraction could not run: ${reason}`));
-            return reply.code(503).send({ error: 'unavailable' });
+            throw new Refused(503, 'unavailable');
           }
           if (result.status === 'failed') {
             // What the parser choked on is the party's document: never logged, only that it failed.
             request.log.warn({ job: id }, 'The document could not be extracted');
           }
-          return (await finishExtraction(db, id, result))
-            ? reply.code(204).send()
-            : reply.code(404).send({ error: 'notFound' });
+          if (!(await finishExtraction(db, id, result))) {
+            throw new Refused(404, 'notFound');
+          }
+          return true;
         });
+        return finished ? reply.code(204).send() : reply;
       } catch (error) {
         if (error instanceof Refused) {
           return reply.code(error.status).send({ error: error.message });

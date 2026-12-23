@@ -35,7 +35,8 @@ export const generateMetadata = async ({ params }: SiteParams): Promise<Metadata
  * settings (open, indexed, counted: PLAN R135), and its addresses (PLAN R129).
  */
 const SitePage = async ({ params }: SiteParams) => {
-  const [found, sites] = await Promise.all([getSite((await params).slug), getSites()]);
+  const { slug } = await params;
+  const [found, sites] = await Promise.all([getSite(slug), getSites()]);
   if (!found || !sites) {
     notFound();
   }
