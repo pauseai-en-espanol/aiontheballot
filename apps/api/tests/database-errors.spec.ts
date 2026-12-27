@@ -1,6 +1,7 @@
 import type { DB } from '@aiontheballot/db/generated/db';
 
 import { type RawBuilder, sql, type Transaction } from 'kysely';
+import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 
 import { databaseRefusal } from '../src/database-errors.js';
@@ -72,12 +73,14 @@ describe('a database refusal, as Postgres raises it', () => {
   it("reports a limit of Postgres's own, such as an index entry too large, as a fault", async () => {
     const error = await inRolledBackTransaction(async (trx) => {
       await actAs(trx, 'aiontheballot_admin', USERS.countryAdminA);
-      // A brand slot's name long and varied enough that its index can't hold it, even compressed. (Slugs, which this
-      // used to take, now stop at 63 characters: migration slug_length.)
-      const slot = Array.from({ length: 1500 }, (_, i) => {
-        const n = (i * 7919) % 676;
-        return String.fromCharCode(97 + Math.floor(n / 26), 97 + (n % 26));
-      }).join('_');
+      // A brand slot's name long enough that its index can't hold it, and with no repeats for any compression to find
+      // (Postgres 19 compresses with lz4, 18 with pglz). (Slugs, which this used to take, now stop at 63 characters:
+      // migration slug_length.)
+      const slot = Array.from({ length: 150 }, (_, i) =>
+        createHash('sha256').update(String(i)).digest(),
+      )
+        .flatMap((digest) => Array.from(digest, (byte) => String.fromCharCode(97 + (byte % 26))))
+        .join('');
       return sql`INSERT INTO app.tenant_brand_selections (tenant_id, slot, brand_asset_id)
                  VALUES (${TENANT_A}, ${slot}, ${SHARED_BRAND_ASSET})`
         .execute(trx)
