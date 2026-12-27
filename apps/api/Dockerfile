@@ -29,6 +29,9 @@ RUN pnpm exec turbo run build --filter=@aiontheballot/api \
 
 # ------ runtime ------
 FROM ${NODE_IMAGE} AS runtime
+# The API, the workers and the jobs run on node alone: without npm, its own dependencies (and their
+# vulnerabilities) aren't in the image.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
 ENV NODE_ENV=production PORT=3001
 WORKDIR /app
 COPY --from=build --chown=node:node /prod/api/package.json ./

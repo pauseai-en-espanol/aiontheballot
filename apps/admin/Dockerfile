@@ -28,6 +28,8 @@ RUN pnpm exec turbo run build --filter=@aiontheballot/admin
 
 # ------ runtime: Next.js standalone output only ------
 FROM ${NODE_IMAGE} AS runtime
+# The admin runs on node alone: without npm, its own dependencies (and their vulnerabilities) aren't in the image.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
 ENV NODE_ENV=production PORT=3002 HOSTNAME=0.0.0.0 NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
 COPY --from=build --chown=node:node /repo/apps/admin/.next/standalone ./
