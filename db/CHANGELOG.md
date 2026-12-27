@@ -1,5 +1,14 @@
 # @aiontheballot/migrations
 
+## 0.36.1
+
+### Patch Changes
+
+- a498b9f: The test of an index entry too large holds on Postgres 19 too, which compresses values another way, and the schema dump
+  is version 19's.
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+
 ## 0.36.0
 
 ### Minor Changes

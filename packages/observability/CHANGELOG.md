@@ -1,5 +1,12 @@
 # @aiontheballot/observability
 
+## 0.2.14
+
+### Patch Changes
+
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+
 ## 0.2.13
 
 ### Patch Changes

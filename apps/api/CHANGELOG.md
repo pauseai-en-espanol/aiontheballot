@@ -1,5 +1,20 @@
 # @aiontheballot/api
 
+## 0.41.2
+
+### Patch Changes
+
+- a498b9f: The test of an index entry too large holds on Postgres 19 too, which compresses values another way, and the schema dump
+  is version 19's.
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+- Updated dependencies [2972c53]
+- Updated dependencies [544c2ab]
+  - @aiontheballot/db@0.20.1
+  - @aiontheballot/domain@0.18.1
+  - @aiontheballot/i18n@0.37.4
+  - @aiontheballot/observability@0.2.14
+
 ## 0.41.1
 
 ### Patch Changes

@@ -1,5 +1,16 @@
 # @aiontheballot/og
 
+## 0.10.1
+
+### Patch Changes
+
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+- Updated dependencies [2972c53]
+- Updated dependencies [544c2ab]
+  - @aiontheballot/domain@0.18.1
+  - @aiontheballot/ui@0.5.5
+
 ## 0.10.0
 
 ### Minor Changes

@@ -1,5 +1,12 @@
 # @aiontheballot/domain
 
+## 0.18.1
+
+### Patch Changes
+
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+
 ## 0.18.0
 
 ### Minor Changes

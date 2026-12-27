@@ -1,5 +1,18 @@
 # @aiontheballot/admin
 
+## 0.44.2
+
+### Patch Changes
+
+- 2972c53: Dependencies bump
+- 544c2ab: Dependencies bump
+- Updated dependencies [2972c53]
+- Updated dependencies [544c2ab]
+  - @aiontheballot/domain@0.18.1
+  - @aiontheballot/i18n@0.37.4
+  - @aiontheballot/observability@0.2.14
+  - @aiontheballot/og@0.10.1
+
 ## 0.44.1
 
 ### Patch Changes
