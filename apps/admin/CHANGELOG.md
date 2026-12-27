@@ -1,5 +1,11 @@
 # @aiontheballot/admin
 
+## 0.44.3
+
+### Patch Changes
+
+- f431888: The images no longer have npm, which they never ran: 23 of the 24 high vulnerabilities a scan found in each were npm's
+
 ## 0.44.2
 
 ### Patch Changes
