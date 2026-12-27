@@ -3,16 +3,16 @@
 aiontheballot-migrations:
   nameOverride: migrations
   image:
-    tag: '0.36.0.3cbbc35'
+    tag: '0.36.1.098467a'
 aiontheballot-api:
   nameOverride: api
   image:
-    tag: '0.41.1.a940c79'
+    tag: '0.41.2.098467a'
 aiontheballot-web:
   nameOverride: web
   image:
-    tag: '0.24.6.a940c79'
+    tag: '0.24.7.098467a'
 aiontheballot-admin:
   nameOverride: admin
   image:
-    tag: '0.44.1.a940c79'
+    tag: '0.44.2.098467a'
