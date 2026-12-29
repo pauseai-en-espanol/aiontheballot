@@ -1,5 +1,11 @@
 # @aiontheballot/migrations
 
+## 0.36.2
+
+### Patch Changes
+
+- 0e8cb7e: Dependencies bump
+
 ## 0.36.1
 
 ### Patch Changes

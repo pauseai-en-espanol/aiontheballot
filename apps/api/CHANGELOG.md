@@ -1,5 +1,11 @@
 # @aiontheballot/api
 
+## 0.41.4
+
+### Patch Changes
+
+- 0e8cb7e: Dependencies bump
+
 ## 0.41.3
 
 ### Patch Changes

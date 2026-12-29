@@ -1,5 +1,11 @@
 # @aiontheballot/admin
 
+## 0.44.4
+
+### Patch Changes
+
+- 0e8cb7e: Dependencies bump
+
 ## 0.44.3
 
 ### Patch Changes
