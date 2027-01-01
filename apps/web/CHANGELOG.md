@@ -1,5 +1,16 @@
 # @aiontheballot/web
 
+## 0.24.10
+
+### Patch Changes
+
+- 937f6b0: Dependencies bump
+- Updated dependencies [937f6b0]
+  - @aiontheballot/domain@0.18.2
+  - @aiontheballot/i18n@0.37.5
+  - @aiontheballot/observability@0.2.15
+  - @aiontheballot/og@0.10.2
+
 ## 0.24.9
 
 ### Patch Changes

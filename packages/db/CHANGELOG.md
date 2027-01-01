@@ -1,5 +1,11 @@
 # @aiontheballot/db
 
+## 0.20.2
+
+### Patch Changes
+
+- 937f6b0: Dependencies bump
+
 ## 0.20.1
 
 ### Patch Changes

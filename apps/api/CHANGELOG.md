@@ -1,5 +1,16 @@
 # @aiontheballot/api
 
+## 0.41.5
+
+### Patch Changes
+
+- 937f6b0: Dependencies bump
+- Updated dependencies [937f6b0]
+  - @aiontheballot/db@0.20.2
+  - @aiontheballot/domain@0.18.2
+  - @aiontheballot/i18n@0.37.5
+  - @aiontheballot/observability@0.2.15
+
 ## 0.41.4
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @aiontheballot/i18n
 
+## 0.37.5
+
+### Patch Changes
+
+- 937f6b0: Dependencies bump
+
 ## 0.37.4
 
 ### Patch Changes

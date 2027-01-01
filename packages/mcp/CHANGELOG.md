@@ -1,5 +1,13 @@
 # @aiontheballot/mcp
 
+## 0.3.9
+
+### Patch Changes
+
+- 937f6b0: Dependencies bump
+- Updated dependencies [937f6b0]
+  - @aiontheballot/domain@0.18.2
+
 ## 0.3.8
 
 ### Patch Changes
